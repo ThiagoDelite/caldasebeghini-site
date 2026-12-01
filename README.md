@@ -34,6 +34,13 @@ Os registros de e-mail do Google Workspace (MX, SPF, DKIM) ficam no mesmo painel
 
 Para atualizar o site, basta editar os arquivos e fazer push na branch `main`. O GitHub publica em cerca de 1 minuto.
 
+## Cartões digitais dos sócios
+
+- https://caldasebeghini.com/jorge/ e https://caldasebeghini.com/david/
+- Cada cartão tem botões de WhatsApp, ligar, site, Instagram, e-mail e "Salvar contato" (arquivo .vcf em `assets/vcard/`).
+- A prévia que aparece no WhatsApp usa `assets/img/og-jorge.png` e `og-david.png`.
+- As páginas têm `noindex` para não competir com a home no Google.
+
 ## Pendências de conteúdo
 
 - Fotos dos sócios (futuro): salvar em `assets/img/` (proporção 4:5) e inserir o bloco indicado no comentário da seção Sócios do index.html.
