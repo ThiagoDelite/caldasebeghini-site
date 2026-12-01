@@ -68,3 +68,8 @@ body {
 .card-address a { color: var(--muted); }
 
 .card-legal { margin: 26px 0 0; font-size: 11px; line-height: 1.5; color: rgba(244, 241, 234, 0.45); }
+
+.section-label {
+  margin: 34px 0 14px; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold);
+}
+.actions--compact .action { padding: 13px 18px; }

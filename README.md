@@ -39,6 +39,7 @@ Para atualizar o site, basta editar os arquivos e fazer push na branch `main`. O
 - https://caldasebeghini.com/jorge/ e https://caldasebeghini.com/david/
 - Cada cartão tem botões de WhatsApp, ligar, site, Instagram, e-mail e "Salvar contato" (arquivo .vcf em `assets/vcard/`).
 - A prévia que aparece no WhatsApp usa `assets/img/og-jorge.png` e `og-david.png`.
+- Página de links para a bio do Instagram: https://caldasebeghini.com/links/ (vCard do escritório em `assets/vcard/escritorio.vcf`, prévia em `og-escritorio.png`).
 - As páginas têm `noindex` para não competir com a home no Google.
 
 ## Pendências de conteúdo
