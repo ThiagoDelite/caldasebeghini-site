@@ -36,7 +36,7 @@ Para atualizar o site, basta editar os arquivos e fazer push na branch `main`. O
 
 ## Pendências de conteúdo
 
-- `OAB/GO [nº]` de cada sócio e `OAB/GO nº [nº da sociedade]` (index.html, rodapé das três páginas).
+- `OAB/GO nº` da sociedade (hoje o rodapé mostra a OAB dos dois sócios).
 - Fotos dos sócios: salvar em `assets/img/jorge.jpg` e `assets/img/david.jpg` (proporção 4:5) e trocar o ícone pelo `<img>` indicado no comentário do HTML.
 - Minibios dos sócios (`[minibio a ser enviada]`).
 - Validar com os sócios a lista de serviços do bloco Direito Imobiliário.
