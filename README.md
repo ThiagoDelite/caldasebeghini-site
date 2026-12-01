@@ -11,19 +11,28 @@ politica-de-privacidade/index.html Política de Privacidade (LGPD)
 assets/css/style.css               Estilos (cores, fontes, layout)
 assets/js/main.js                  Menu mobile e envio do formulário para o WhatsApp
 assets/img/                        Logos (branca e preta)
-CNAME                              Domínio caldasebeghini.adv.br
+CNAME                              Domínio caldasebeghini.com
 robots.txt / sitemap.xml           SEO
 .nojekyll                          Faz o GitHub Pages servir os arquivos como estão
 ```
 
-## Publicar no GitHub Pages
+## Publicação
 
-1. Criar um repositório novo (ex.: `caldasebeghini-site`) e subir todos os arquivos desta pasta na raiz.
-2. No repositório: Settings > Pages > Source: "Deploy from a branch" > Branch `main`, pasta `/ (root)`.
-3. Em Settings > Pages > Custom domain, confirmar `caldasebeghini.adv.br` e marcar "Enforce HTTPS".
-4. Desativar o GitHub Pages do repositório antigo (Lovable), para o domínio não ficar em dois lugares.
+O site é publicado pelo GitHub Pages deste repositório (Settings > Pages > Deploy from a branch > `main`, pasta raiz), no domínio `caldasebeghini.com`, com "Enforce HTTPS" ativo.
 
-O DNS do domínio já aponta para o GitHub Pages, então não precisa mudar nada no registro.br, desde que o novo repositório fique na mesma conta do GitHub.
+DNS do domínio (gerenciado na Squarespace, pelo Google Workspace):
+
+| Tipo  | Nome | Valor |
+|-------|------|-------|
+| A     | @    | 185.199.108.153 |
+| A     | @    | 185.199.109.153 |
+| A     | @    | 185.199.110.153 |
+| A     | @    | 185.199.111.153 |
+| CNAME | www  | thiagodelite.github.io |
+
+Os registros de e-mail do Google Workspace (MX, SPF, DKIM) ficam no mesmo painel e não devem ser alterados ao mexer no site.
+
+Para atualizar o site, basta editar os arquivos e fazer push na branch `main`. O GitHub publica em cerca de 1 minuto.
 
 ## Pendências de conteúdo
 

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://caldasebeghini.adv.br/sitemap.xml
+Sitemap: https://caldasebeghini.com/sitemap.xml
